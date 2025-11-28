@@ -1,0 +1,12 @@
+/* Main stylesheet: imports all component styles */
+
+@import url("reset.css");
+@import url("components/typography.css");
+@import url("components/container.css");
+@import url("components/navbar.css");
+@import url("components/banner.css");
+@import url("components/cards.css");
+@import url("components/button.css");
+@import url("components/about.css");
+@import url("components/typeform.css");
+@import url("components/responsive.css");

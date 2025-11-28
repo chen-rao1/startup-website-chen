@@ -1,0 +1,9 @@
+/* Typeform embed */
+
+.typeform-embed-wrapper {
+  margin-top: 24px;
+}
+
+.typeform-embed-wrapper iframe {
+  border-radius: 6px;
+}

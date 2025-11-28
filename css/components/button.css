@@ -1,0 +1,37 @@
+/* Buttons */
+
+.btn-primary {
+  display: inline-block;
+  background-color: #536DFE;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(83, 109, 254, 0.35);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+  background-color: #2E3BB7;
+  color: #ffffff;
+  box-shadow: 0 10px 26px rgba(83, 109, 254, 0.45);
+  transform: translateY(-1px);
+}
+
+/* Small button in navbar */
+
+.btn-small {
+  display: inline-block;
+  background: #536DFE;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.btn-small:hover {
+  background: #2E3BB7;
+  color: #ffffff;
+}

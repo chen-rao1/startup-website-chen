@@ -1,0 +1,10 @@
+/* Simple reset to start from a clean base */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}

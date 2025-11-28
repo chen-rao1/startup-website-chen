@@ -1,0 +1,20 @@
+/* Layout: container and sections */
+
+.container {
+  width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.section {
+  padding: 60px 0;
+}
+
+.section-grey {
+  background: #F2F4FB;
+}
+
+.section-intro {
+  max-width: 550px;
+  margin-bottom: 24px;
+}
